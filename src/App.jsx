@@ -38,6 +38,16 @@ function App() {
   }, [])
 
   useEffect(() => {
+    const hash = window.location.hash.slice(1)
+    if (!hash) return
+
+    const frame = window.requestAnimationFrame(() => {
+      document.getElementById(hash)?.scrollIntoView({ block: 'start' })
+    })
+    return () => window.cancelAnimationFrame(frame)
+  }, [])
+
+  useEffect(() => {
     if (!supabase) return
     supabase
       .from('reviews')
