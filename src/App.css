@@ -46,6 +46,11 @@
 .approachGrid h2 { margin: 0; max-width: 650px; font-family: Georgia, serif; font-size: clamp(42px, 5vw, 72px); line-height: 1.02; letter-spacing: -.04em; font-weight: 400; }
 .approachText { padding-top: 8px; }
 .approachText p { margin: 0 0 24px; line-height: 1.75; color: #555259; font-size: 17px; }
+.approachDetails { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 58px; }
+.approachDetail { display: grid; grid-template-columns: 42px 1fr; gap: 18px; padding: 27px 28px 30px; border: 1px solid var(--line); background: var(--sand-light); }
+.approachDetail > span { padding-top: 3px; color: var(--accent-strong); font-family: Georgia, serif; font-size: 13px; }
+.approachDetail h3 { margin: 0 0 12px; font-family: Georgia, serif; font-size: clamp(23px, 2.2vw, 30px); line-height: 1.15; font-weight: 400; }
+.approachDetail p { max-width: 540px; margin: 0; color: #555259; font-size: 15px; line-height: 1.7; }
 
 .topics { width: 100%; max-width: none; padding-left: 5.5vw; padding-right: 5.5vw; background: var(--sand); }
 .topicList { max-width: 1320px; margin-inline: auto; }
@@ -143,6 +148,10 @@ footer small { color: #777175; }
   .sectionLabel { margin-bottom: 32px; }
   .approachGrid { grid-template-columns: 1fr; gap: 28px; }
   .approachGrid h2 { font-size: 42px; }
+  .approachDetails { grid-template-columns: 1fr; gap: 14px; margin-top: 34px; }
+  .approachDetail { grid-template-columns: 32px 1fr; gap: 12px; padding: 22px 18px 24px; }
+  .approachDetail h3 { font-size: 25px; }
+  .approachDetail p { font-size: 14px; }
   .topics { width: 100%; padding-inline: 20px; }
   .topic { grid-template-columns: 42px 1fr; padding: 20px 0; min-height: 116px; }
   .topic p { grid-column: 2; margin-top: 8px; font-size: 14px; }
