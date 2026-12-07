@@ -17,6 +17,8 @@ const topics = [
   ['07', 'Подготовка к экзаменам в колледжах', ''],
 ]
 
+const tickerSequence = 'Δ · МАТЕМАТИКА БЕЗ ГРАНИЦ · a² + b² = c² · АЛГЕБРА · D = b² − 4ac · ГЕОМЕТРИЯ · S = πr² · АНАЛИЗ · (a + b)² = a² + 2ab + b² · ЛОГИКА · sin²x + cos²x = 1 · Δ · МАТЕМАТИКА БЕЗ ГРАНИЦ · eⁱπ + 1 = 0 · Δ · МАТЕМАТИКА БЕЗ ГРАНИЦ · ∑ₖ₌₁ⁿ k = n(n + 1)/2 · '
+
 function BookingButton({ children = 'Записаться на занятие', className = '' }) {
   return <a className={`button ${className}`} href={C.bookingUrl} target="_blank" rel="noreferrer">{children}<span aria-hidden="true">↗</span></a>
 }
@@ -156,7 +158,7 @@ function App() {
         </section>
 
         <div className="ticker" aria-hidden="true">
-          <div>АЛГЕБРА · ГЕОМЕТРИЯ · ФУНКЦИИ · ЗАДАЧИ · ПОНИМАНИЕ · АЛГЕБРА · ГЕОМЕТРИЯ · ФУНКЦИИ · ЗАДАЧИ · ПОНИМАНИЕ ·</div>
+          <div>{tickerSequence}{tickerSequence}</div>
         </div>
 
         <section className="approach section" id="approach" data-reveal>
